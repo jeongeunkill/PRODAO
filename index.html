@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PRODAO Wallet – DID Identity Proposal | 길정은</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <!-- Floating Nav -->
+  <nav class="navigation glass">
+    <div class="caption">페이지 이동</div>
+    <button class="nav-btn" data-go="1">01. Cover</button>
+    <button class="nav-btn" data-go="2">02. Brand Context</button>
+    <button class="nav-btn" data-go="3">03. Market Insight</button>
+    <button class="nav-btn" data-go="4">04. Concept</button>
+    <button class="nav-btn" data-go="5">05. UX Structure</button>
+    <button class="nav-btn" data-go="6">06. UI Proposal</button>
+    <button class="nav-btn" data-go="7">07. Visual System</button>
+    <button class="nav-btn" data-go="8">08. Process</button>
+    <button class="nav-btn" data-go="10">09. DID Mockups</button>
+    <button class="nav-btn" data-go="9">10. Conclusion</button>
+  </nav>
+
+  <main class="container">
+    <!-- 01 Cover -->
+    <section class="page" id="page1">
+      <div class="orbit-glow center"></div>
+      <div class="glass-card center-card"></div>
+      <div class="content">
+        <h1 class="title">PRODAO Wallet<br/>DID Identity Proposal</h1>
+        <p class="subtitle">“PRODAO Wallet은 Web3의 신뢰 구조를 UX로 시각화한 솔루션입니다.”</p>
+        <p class="body-text mt-241">KIL JEONG EUN | UI·UX Designer</p>
+      </div>
+    </section>
+
+    <!-- 02 Brand Context -->
+    <section class="page" id="page2">
+      <div class="content">
+        <h1 class="title">From Asset to Identity</h1>
+        <p class="body-text mt-40 max-900">
+          PRODAO Wallet은 자산 중심의 지갑을 넘어, 나의 데이터·신뢰·역할(Holder/Issuer/Verifier)이 한 곳에서
+          연결되는 <b>정체성 중심의 허브</b>를 지향합니다. 데이터가 나를 증명하고, 신뢰가 경험으로 느껴지는 구조를
+          <b>시각 언어(Orbit/Glow)</b>로 풀어 UX에 반영합니다.
+        </p>
+        <p class="caption mt-241">Decentralization · Self-Sovereignty · Trust · Identity · Orbit</p>
+
+        <div class="grid-2 mt-28">
+          <div class="card">
+            <h3 class="kicker">리디자인 제안 원칙</h3>
+            <ul class="ul">
+              <li><b>핵심 플로우 보존:</b> 송금/수신/스캔 흐름은 유지, DID는 <b>탭/카드</b>로 자연 통합</li>
+              <li><b>컴포넌트 재사용:</b> Flutter 패턴 유지, 컬러·타입·모션 <b>토큰만 확장</b></li>
+              <li><b>서버 의존 최소화:</b> 검증/만료/위변조는 <b>온체인/분산스토리지</b> 근거, 서버는 캐시 보조</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="kicker">리스크 & 가설</h3>
+            <ul class="ul">
+              <li><b>가설 A:</b> <b>All-in-One QR</b>로 발급/소지/검증을 한 화면에 수렴하면 초심자 혼란이 감소</li>
+              <li><b>가설 B:</b> <b>빛/궤도</b> 기반 시각 언어가 텍스트보다 검증 이해도를 향상</li>
+              <li><b>리스크:</b> 온체인 지연 → <b>낙관적 UI</b> + 블록 높이/해시 노출로 투명성 보완</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Market Insight -->
+    <section class="page" id="page3">
+      <div class="content">
+        <h1 class="title">Global DID Experience Landscape</h1>
+        <p class="subtitle mt-20">기술 중심에서 감성·경험 중심으로</p>
+      </div>
+
+      <div class="brand-grid">
+        <div class="brand-circle" data-name="Worldcoin"></div>
+        <div class="brand-circle" data-name="Polygon ID"></div>
+        <div class="brand-circle" data-name="LINE NEXT / DOSI"></div>
+        <div class="brand-circle" data-name="MetaMask"></div>
+      </div>
+
+      <div class="callout info absolute-b">
+        <b>평가 포인트 대응</b> — (1) <b>방향성/기획</b>: 자산→정체성 전환,
+        (2) <b>기술 해석</b>: DID를 <b>All-in-One QR</b>로 단순화,
+        (3) <b>마일스톤</b>: Research→Concept→Wireframe→Prototype,
+        (4) <b>표현력</b>: 다크 네온 브랜드북 + Glass/상태 모션
+      </div>
+    </section>
+
+    <!-- 04 Concept -->
+    <section class="page" id="page4">
+      <div class="orbit-glow center"></div>
+      <div class="glass-card center-card"></div>
+      <div class="content">
+        <h1 class="title">Orbit ID</h1>
+        <p class="subtitle mt-20">나의 신뢰가 빛으로 표현되는 디지털 아이덴티티</p>
+
+        <div class="grid-2 mt-25">
+          <div class="card">
+            <h3 class="kicker">Design Principles</h3>
+            <ul class="ul">
+              <li><b>Explain by Seeing</b> — 텍스트보다 <b>빛/궤도</b>로 상태를 직관화</li>
+              <li><b>Minimum to Verify</b> — 검증에 필요한 <b>최소 데이터</b>만 공유</li>
+              <li><b>Consistent Tokens</b> — 컬러/타입/모션의 <b>일관성</b> 유지</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="kicker">State Model</h3>
+            <ul class="ul">
+              <li><b>Valid:</b> Mint Glow(완만한 pulse)</li>
+              <li><b>Fail:</b> Orange Flash + 해시/타임스탬프 재확인</li>
+              <li><b>Expired:</b> Violet Dim + 갱신 CTA</li>
+              <li><b>Pending:</b> Soft glow + 진행 안내</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 UX Structure -->
+    <section class="page" id="page5">
+      <div class="content">
+        <h1 class="title">Experience Flow</h1>
+        <p class="caption mt-8">Issuer / Holder / Verifier를 한 눈에 – Orbit으로 수렴</p>
+      </div>
+
+      <div class="flow-diagram">
+        <div class="flow-node">My Data</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">Orbit ID</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">Activity</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">Badges</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">Visibility</div>
+      </div>
+
+      <div class="grid-2 bottom-block">
+        <div class="card">
+          <h3 class="kicker">성공 지표(KPI)</h3>
+          <ul class="ul">
+            <li>검증 완료까지 <b>TTV</b> 30% 단축</li>
+            <li>검증 실패→성공 전환률 <b>+20%</b></li>
+            <li>DID 카드 진입 후 이탈률 <b>-25%</b></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">엣지 케이스</h3>
+          <ul class="ul">
+            <li>오프라인 스캔: 로컬 서명 후 온라인 시 보강 검증</li>
+            <li>체인 혼잡: 낙관적 UI → 확정 시 상태 보정</li>
+            <li>위변조 의심: 실패 사유/재시도 가이드 + 신고 CTA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 UI Proposal -->
+    <section class="page" id="page6">
+      <div class="content">
+        <h1 class="title">Key Screens</h1>
+      </div>
+
+      <div class="mockup-grid1">
+        <div class="mockup-frame">
+          <div class="mockup-head">Orbit ID Card View</div>
+          <div class="mockup-body">
+            <div class="demo-card glass">
+              <div class="orbit-logo" aria-hidden="true"></div>
+              <div class="demo-lines">
+                <div class="line w-70"></div>
+                <div class="line w-40"></div>
+                <div class="line w-55"></div>
+              </div>
+              <div class="qr fake"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">Activity Orbit</div>
+          <div class="mockup-body">
+            <div class="orbit-viz">
+              <div class="planet center"></div>
+              <div class="ring r1"></div>
+              <div class="ring r2"></div>
+              <div class="ring r3"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">Verified Badges</div>
+          <div class="mockup-body badge-list">
+            <span class="chip success">KYC • Valid</span>
+            <span class="chip warn">Email • Pending</span>
+            <span class="chip danger">License • Fail</span>
+            <span class="chip neutral">Org • Expired</span>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">Visibility Control</div>
+          <div class="mockup-body">
+            <div class="toggle-row">
+              <span>Show real-name</span>
+              <div class="toggle on"><i></i></div>
+            </div>
+            <div class="toggle-row">
+              <span>Share org credential</span>
+              <div class="toggle off"><i></i></div>
+            </div>
+            <div class="toggle-row">
+              <span>Share activity score</span>
+              <div class="toggle on"><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3 bottom-block2">
+        <div class="card">
+          <h3 class="kicker">접근성 (A11y)</h3>
+          <ul class="ul tight">
+            <li>네온 대비비율 준수(배경 대비 ≥ 4.5:1)</li>
+            <li>상태 색 + 아이콘/텍스트 동시 제공</li>
+            <li>모션 감도 옵션(감소/끄기)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">국제화 (i18n)</h3>
+          <ul class="ul tight">
+            <li>숫자/날짜/주소 단축 포맷 다국어 변환</li>
+            <li>라벨을 <b>키 기반</b>으로 분리</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">Dev 핸드오프</h3>
+          <ul class="ul tight">
+            <li>상태 enum: <code>valid|fail|expired|pending</code></li>
+            <li>토큰/모션: <code>color.violet</code>, <code>motion.pulse.slow</code></li>
+            <li>컴포넌트: Card/QR/Badge/Chip</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 Visual System -->
+    <section class="page" id="page7">
+      <div class="content">
+        <h1 class="title">Visual System</h1>
+      </div>
+
+      <div class="grid-2 palette">
+        <div class="card">
+          <h3 class="kicker">Colors</h3>
+          <div class="swatches">
+            <div class="swatch violet"></div>
+            <div class="swatch mint"></div>
+            <div class="swatch orange"></div>
+            <div class="swatch dark"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="kicker">Typography</h3>
+          <p class="body-text"><b>Title:</b> Montserrat 700<br/><b>Body:</b> Inter 400/600</p>
+          <p class="body-text mt-12"><b>Motions:</b> Glow(확신) · Pulse(검증) · Dim(보안)</p>
+        </div>
+      </div>
+
+      <div class="card tokens">
+        <h3 class="kicker">Design Tokens</h3>
+        <ul class="ul">
+          <li><b>Color:</b> <code>violet=#7D4BFF</code>, <code>mint=#6FF1C2</code>, <code>orange=#D6782A</code>, <code>bg=#0A0A0A</code></li>
+          <li><b>Type:</b> Title <code>Montserrat/700</code>, Body <code>Inter/400</code></li>
+          <li><b>Radius:</b> <code>card=20</code>, <code>chip=999</code></li>
+          <li><b>Motion:</b> <code>pulse.slow=4s</code>, <code>glow.medium</code>, <code>dim.fast</code></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 08 Process -->
+    <section class="page" id="page8">
+      <div class="content">
+        <h1 class="title">Process & Timeline</h1>
+      </div>
+
+      <div class="grid-4 steps">
+        <div class="step">
+          <div class="step-title">01 Research</div>
+          <div class="step-desc">벤치마킹·현 앱 진단·요구사항 정리</div>
+        </div>
+        <div class="step">
+          <div class="step-title">02 Concept</div>
+          <div class="step-desc">Orbit ID 정의·용어/IA·리디자인 범위 확정</div>
+        </div>
+        <div class="step">
+          <div class="step-title">03 Wireframe</div>
+          <div class="step-desc">Issuer/Holder/Verifier 플로우·All-in-One QR</div>
+        </div>
+        <div class="step">
+          <div class="step-title">04 Prototype</div>
+          <div class="step-desc">키스크린·모션 가이드·개발 명세</div>
+        </div>
+      </div>
+
+      <div class="grid-2 bottom-block1">
+        <div class="card">
+          <h3 class="kicker">일정(예시)</h3>
+          <ul class="ul tight">
+            <li>D-6~5: 리서치 결과(1p) + 문제정의(1p)</li>
+            <li>D-5~4: 컨셉 보드(Orbit/All-in-One) 2안</li>
+            <li>D-4~2: 와이어프레임(플로우/상태)</li>
+            <li>D-2~0: 키스크린·모션·명세 패키지</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">산출물(Dev-ready)</h3>
+          <ul class="ul tight">
+            <li>상태 다이어그램 + enum 정의</li>
+            <li>토큰 JSON(컬러/타입/모션)</li>
+            <li>컴포넌트 명세서(Figma/Zeplin)</li>
+            <li>모션 시연 MP4/GIF</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 10 DID Mockups -->
+    <section class="page" id="page10">
+      <div class="content">
+        <h1 class="title">DID Mockups</h1>
+        <p class="caption mt-8">Glass 카드 / All-in-One QR / Verifier 상태(Valid/Expired)</p>
+      </div>
+
+      <div class="mockup-grid">
+        <div class="mockup-frame">
+          <div class="mockup-head">Glass ID Card</div>
+          <div class="mockup-body">
+            <div class="demo-card glass large">
+              <div class="orbit-logo big"></div>
+              <div class="demo-lines">
+                <div class="line w-70"></div>
+                <div class="line w-55"></div>
+                <div class="line w-40"></div>
+              </div>
+              <div class="qr fake"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">All-in-One QR</div>
+          <div class="mockup-body">
+            <div class="qr-board glass">
+              <div class="qr fake big"></div>
+              <div class="qr-meta">
+                <div class="row"><span class="lbl">DID</span><span class="val">did:prod:0x12…9a</span></div>
+                <div class="row"><span class="lbl">Network</span><span class="val">PRODAO Main</span></div>
+                <div class="row"><span class="lbl">Type</span><span class="val">KYC • Credential</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">Verifier – Valid</div>
+          <div class="mockup-body state valid">
+            <div class="state-dot"></div>
+            <div class="state-text">Valid</div>
+          </div>
+        </div>
+        <div class="mockup-frame">
+          <div class="mockup-head">Verifier – Expired</div>
+          <div class="mockup-body state expired">
+            <div class="state-dot"></div>
+            <div class="state-text">Expired</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2 bottom-block3">
+        <div class="card">
+          <h3 class="kicker">상태 기준</h3>
+          <ul class="ul tight">
+            <li><b>Success:</b> 체인 상 유효 서명 + 만료기간 내</li>
+            <li><b>Fail:</b> 해시 불일치/서명 오류/취소됨</li>
+            <li><b>Expired:</b> 만료일 경과(갱신 필요)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">검증 단서(Verifier 노출)</h3>
+          <ul class="ul tight">
+            <li>인증 타입, 블록 높이, Tx 해시 축약, 네트워크</li>
+            <li>공개 범위(최소 데이터 공유) 고지</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2 mt-24">
+        <div class="card">
+          <h3 class="kicker">평가 포인트 & 직접 대응</h3>
+          <ul class="ul">
+            <li><b>방향성·기획:</b> Orbit ID 컨셉으로 복잡도를 감성 메타포로 단순화</li>
+            <li><b>기술 해석:</b> All-in-One QR로 DID 검증 흐름을 한 화면에 수렴</li>
+            <li><b>마일스톤:</b> 4단계(Research → Concept → Wireframe → Prototype) 제시</li>
+            <li><b>표현력:</b> 다크 네온 브랜드북 + Glass 카드/상태 모션 가이드</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="kicker">리디자인 원칙(기존 앱 고려)</h3>
+          <ul class="ul">
+            <li><b>내비 보존:</b> 자산·전송·스캔 교란 없이 DID 탭/카드 삽입</li>
+            <li><b>컴포넌트 재사용:</b> Flutter 패턴 유지, 스타일 토큰만 확장</li>
+            <li><b>최소 서버:</b> 온체인 중심, 서버는 캐시 보조</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page9">
+      <div class="orbit-glow center"></div>
+      <div class="content">
+        <h1 class="title">Designing Trust<br/>as Experience</h1>
+        <p class="subtitle mt-20">Orbit ID는 기술을 감성으로 번역한 디자인입니다.</p>
+        <div class="callout success mt-20">
+          본 제안은 (1) 명확한 <b>방향성/기획</b>, (2) DID의 <b>시각적 해석</b>, (3) <b>마일스톤 기반</b> 일정,
+          (4) <b>브랜드북급 표현력</b>을 갖춘 실행안을 제시합니다.
+        </div>
+        <p class="body-text mt-241">KIL JEONG EUN | UI·UX Designer</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
